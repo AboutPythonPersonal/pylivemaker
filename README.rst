@@ -1,3 +1,11 @@
+Fork 同步记录 · 2026-12-22
+------------------------------------------------
+
+- 同步前的 Fork 提交为 `b8635f61ee6a9810e025d1d16a15c0f05d498df9 <https://github.com/pmrowla/pylivemaker/commit/b8635f61ee6a9810e025d1d16a15c0f05d498df9>`__。
+- 当前基于正式发布版 v1.2.1，对应提交为 `b8635f61ee6a9810e025d1d16a15c0f05d498df9 <https://github.com/pmrowla/pylivemaker/commit/b8635f61ee6a9810e025d1d16a15c0f05d498df9>`__。
+
+----
+
 ===========
 pylivemaker
 ===========
