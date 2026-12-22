@@ -2,7 +2,8 @@ Fork 同步记录 · 2026-12-22
 ------------------------------------------------
 
 - 同步前的 Fork 提交为 `b8635f61ee6a9810e025d1d16a15c0f05d498df9 <https://github.com/pmrowla/pylivemaker/commit/b8635f61ee6a9810e025d1d16a15c0f05d498df9>`__。
-- 当前基于正式发布版 v1.2.1，对应提交为 `b8635f61ee6a9810e025d1d16a15c0f05d498df9 <https://github.com/pmrowla/pylivemaker/commit/b8635f61ee6a9810e025d1d16a15c0f05d498df9>`__。
+- 回溯版本采用正式发布版 v1.2.1，对应提交为 `b8635f61ee6a9810e025d1d16a15c0f05d498df9 <https://github.com/pmrowla/pylivemaker/commit/b8635f61ee6a9810e025d1d16a15c0f05d498df9>`__。
+- 当前代码已同步至 pmrowla/pylivemaker 的 master 分支提交 `23a89395d2d30533bcf9bac79b2c2135b31d69d1 <https://github.com/pmrowla/pylivemaker/commit/23a89395d2d30533bcf9bac79b2c2135b31d69d1>`__。除本段记录外，文件内容与该提交一致。
 
 ----
 
@@ -30,7 +31,7 @@ should also work for other LiveMaker games.
 
 Based on tinfoil's irl_.
 
-Requires Python 3 (3.8 and later).
+Requires Python 3 (3.11 and later).
 
 
 * Free software: GNU General Public License v3
